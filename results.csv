@@ -1,0 +1,576 @@
+provider,model,question,answer,tokens_in,tokens_out,latency_s,rating
+gemini,gemini-3.8-flash,"What is the difference between aperture, shutter speed and ISO, and how does each affect a video shot?","In video and photography, **Aperture**, **Shutter Speed**, and **ISO** make up the **Exposure Triangle**. Together, they control how bright or dark your video is (exposure). 
+
+However, each setting also controls a specific **creative/visual element** of the shot. In video, understanding these secondary effects is critical because video has stricter rules than still photography.
+
+Here is the difference between them and how each affects your video.
+
+---
+
+### 1. Aperture (Depth of Field)
+* **What it is:** The physical opening inside your camera lens that expands or shrinks to let light in. It is measured in **f-stops** (e.g., f/1.8, f/4, f/11).
+* **Counter-intuitive rule:** A *smaller* f-number means a *larger* opening (more light). A *larger* f-number means a *smaller* opening (less light).
+
+#### How it affects a video shot:
+* **Depth of Field (Blurry vs. Sharp Backgrounds):**
+  * **Low f-stop (e.g., f/1.8, f/2.8):** Creates a ""shallow depth of field."" Your subject is sharp, but the background is creamy and blurred (often called *bokeh*). This gives that cinematic, high-production look and isolates the subject.
+  * **High f-stop (e.g., f/8, f/16):** Creates a ""deep depth of field."" Almost everything in the frame—from the subject to the background—is sharp and in focus. This is great for landscapes, architecture, or wide establishing shots.
+* **Focus difficulty:** A very low aperture (like f/1.4) makes it harder to keep a moving subject in focus during video recording.
+
+---
+
+### 2. Shutter Speed (Motion Blur)
+* **What it is:** How long the camera's sensor is exposed to light for *each individual frame* of the video. It is measured in fractions of a second (e.g., 1/50, 1/200, 1/1000).
+* **The Video Rule (The 180-Degree Rule):** Unlike photography—where you can change shutter speed freely—**video requires a specific shutter speed to look natural.** As a rule of thumb, **your shutter speed should be double your frame rate.**
+  * Shooting at 24 fps (cinema standard) $\rightarrow$ Shutter speed: **1/48 or 1/50s**
+  * Shooting at 60 fps (smooth/slow-motion) $\rightarrow$ Shutter speed: **1/120 or 1/125s**
+
+#### How it affects a video shot:
+* **Motion Blur:**
+  * **Standard (Double frame rate):** Creates natural-looking motion blur that mimics how the human eye perceives movement.
+  * **Fast Shutter (e.g., 1/500s or 1/1000s):** Eliminates motion blur. Movement looks hyper-crisp, jittery, and ""staccato"" (think of the intense, chaotic beach landing scene in *Saving Private Ryan* or fast action sports).
+  * **Slow Shutter (e.g., 1/20s):** Introduces excessive motion blur. The footage will look smeary, dizzying, or dreamlike (often used for drunk or hallucination scenes).
+
+---
+
+### 3. ISO (Digital Noise / Grain)
+* **What it is:** The artificial amplification of the camera sensor’s sensitivity to light. It is measured in numbers (e.g., 100, 400, 1600, 6400).
+* **The Rule:** Keep ISO as low as possible for the cleanest image.
+
+#### How it affects a video shot:
+* **Image Cleanliness (Noise/Grain):**
+  * **Low ISO (e.g., 100 - 400):** Results in a clean, sharp, professional-looking image with maximum dynamic range (the ability to see details in both bright skies and dark shadows).
+  * **High ISO (e.g., 3200+):** Allows you to shoot in dark/night environments, but it introduces **digital noise (visual static/grain)**. In video, this noise ""dances"" from frame to frame, which can look very distracting and muddy, ruining the sharpness of your footage.
+
+---
+
+### Summary of Differences
+
+| Setting | What it physically does | Exposure Effect | Creative Visual Effect in Video |
+| :--- | :--- | :--- | :--- |
+| **Aperture** | Changes size of lens opening | Low f-number = Brighter | Controls **Depth of Field** (background blur) |
+| **Shutter Speed** | Changes exposure time per frame | Slower = Brighter | Controls **Motion Blur** (smooth vs. jittery) |
+| **ISO** | Electronically amplifies the signal | Higher = Brighter | Controls **Noise / Grain** (clean vs. gritty) |
+
+### The ""Video Dilemma"" (Why ND Filters Matter)
+Because of the **180-Degree Rule**, your shutter speed is effectively ""locked"" based on your frame rate. If you are shooting outside on a sunny day and want a blurry background (low aperture like f/1.8), your image will be completely overexposed and pure white. 
+
+Because you cannot raise your shutter speed without making your video look choppy, videographers use **ND (Neutral Density) filters**—which are essentially sunglasses for your lens—allowing you to shoot at f/1.8 and 1/50s in bright sunlight.",22,1246,19.04,correct
+gemini,gemini-3.8-flash,"What does the 180-degree shutter rule mean, and why is it used in filmmaking?","The **180-degree shutter rule** is a standard filmmaking guideline that dictates the relationship between your **frame rate** (how many pictures your camera takes per second) and your **shutter speed** (how long each individual picture is exposed to light).
+
+In simple terms, the rule states that:
+**Your shutter speed should always be set to double your frame rate (as a fraction).**
+
+$$\text{Shutter Speed} = \frac{1}{2 \times \text{Frame Rate}}$$
+
+### Examples:
+* If you shoot at **24 frames per second (fps)** (standard cinematic frame rate), your shutter speed should be **1/48 of a second** (most digital cameras round this to **1/50**).
+* If you shoot at **60 fps** (for slow motion), your shutter speed should be **1/120 of a second**.
+* If you shoot at **120 fps**, your shutter speed should be **1/240 of a second**.
+
+---
+
+### Where does the name come from?
+The term comes from the era of mechanical film cameras. 
+
+Early motion picture cameras used a physical, rotating circular disc as a shutter. Half of the disc was open to let light hit the film, and the other half was solid metal to block light while the next frame of film was pulled into place. Because half of a 360-degree circle is **180 degrees**, the film was exposed to light for exactly half the duration of each frame. 
+
+Even though modern digital cameras use electronic sensors rather than physical rotating discs, the terminology and visual aesthetic remain the same.
+
+---
+
+### Why is it used?
+
+The primary reason filmmakers stick to the 180-degree rule is **motion blur**.
+
+#### 1. It Mimics Human Vision
+The human eye does not perceive the world in sharp, static snapshots; when an object moves quickly past us, our eyes naturally register a certain amount of blur. Setting your camera to a 180-degree shutter creates a balance of motion blur that looks completely natural and smooth to the human brain.
+
+#### 2. It Creates the ""Cinematic Look""
+Audiences have been watching movies shot with 180-degree shutters for over a century. We have been psychologically conditioned to associate this specific amount of motion blur with high-production, professional cinema. 
+
+---
+
+### What happens if you break the rule?
+
+Filmmakers intentionally break the 180-degree rule for creative effect:
+
+#### If the shutter is too fast (e.g., 45-degree shutter / 1/200s at 24fps):
+* **The Look:** Motion becomes very sharp, jittery, and ""staccato,"" with virtually no motion blur. 
+* **The Effect:** It adds a sense of panic, chaos, or hyper-realism. 
+* **Famous Example:** The opening D-Day beach landing in *Saving Private Ryan* and the action sequences in *Gladiator* used a narrow (45-degree to 90-degree) shutter to make explosions, flying dirt, and combat feel jarring and violent.
+
+#### If the shutter is too slow (e.g., 360-degree shutter / 1/24s at 24fps):
+* **The Look:** Extreme motion blur, where objects smear across the screen and light trails appear.
+* **The Effect:** It creates a dreamlike, sluggish, drunken, or disoriented feeling.
+* **Famous Example:** Often used in scenes where a character is drugged, concussed, or walking through a crowded club.",22,778,13.02,correct
+gemini,gemini-3.8-flash,What is a LUT in color grading and how is it different from a preset?,"In color grading, **LUT** stands for **Look-Up Table**. 
+
+While both LUTs and presets are used to change the look of an image or video with a single click, they work fundamentally differently under the hood.
+
+Here is a breakdown of what a LUT is and how it differs from a preset.
+
+---
+
+### What is a LUT?
+
+A LUT is a mathematical file (usually ending in `.cube`) that maps an input color to an output color. You can think of it as a **color dictionary** or a mathematical cheat sheet:
+* It looks at a pixel’s original color: *""Input is Color A.""*
+* It finds Color A in the table: *""Color A transforms into Color B.""*
+* It applies Color B to the output image.
+
+LUTs are primarily used in video production for two main purposes:
+1. **Technical/Conversion LUTs:** To convert flat, desaturated footage (like Log profiles from Sony, Canon, or ARRI) into standard color spaces (like Rec.709) so the footage looks natural to the human eye.
+2. **Creative LUTs:** To apply a stylized color grade (like a vintage film look, or a ""teal and orange"" blockbuster look) uniformly across footage.
+
+---
+
+### LUT vs. Preset: The Key Differences
+
+The easiest way to understand the difference is: **A LUT is a fixed mathematical formula, while a preset is a saved set of slider positions.**
+
+| Feature | LUT (Look-Up Table) | Preset |
+| :--- | :--- | :--- |
+| **How it works** | Remaps color and luminance mathematically. | Remembers specific slider adjustments you made in a program. |
+| **Flexibility** | **""Black Box.""** You can usually only adjust the overall opacity/intensity. You cannot ""open"" it to see individual settings. | **Completely Customizable.** You can see and tweak every single slider (e.g., dial down exposure, increase shadows). |
+| **What it can affect** | **Colors and tones only.** It cannot add film grain, sharpening, vignettes, or lens distortion. | **Anything the software allows.** Color, exposure, grain, vignettes, sharpening, masks, motion blur, etc. |
+| **Compatibility** | **Universal.** A `.cube` file works in Premiere, DaVinci Resolve, Final Cut Pro, Photoshop, and even inside camera monitors. | **Software-specific.** A Premiere Pro preset only works in Premiere; a Lightroom preset only works in Lightroom. |
+
+---
+
+### A Real-World Analogy
+
+* **A LUT is like tinted sunglasses:** It takes whatever light comes through it and shifts it uniformly according to the tint of the glass. You can take the glasses off or push them halfway down your nose (opacity), but you can't tell the glasses to ""tint the reds less, but keep the blues.""
+* **A Preset is like a recipe card:** It says, *""Add 2 pinches of contrast, drop the highlights by 10%, and add a dash of grain.""* If the dish is too salty, you can easily go in and reduce just the salt without changing the rest of the ingredients.
+
+### Summary: When should you use which?
+
+* **Use a LUT** when you need cross-platform consistency, when converting flat Log footage to standard video, or to monitor color on a film set in real-time.
+* **Use a Preset** when working entirely inside one program (like Lightroom or Premiere) and you want a fully customizable starting point that also includes effects like grain, vignettes, or sharpening. *(Note: A preset can actually contain a LUT inside of it!)*",17,775,16.95,correct
+gemini,gemini-3.8-flash,"Explain the difference between a cut, a dissolve and a match cut in editing.","In film and video editing, transitions control how the audience experiences time, space, and emotional meaning. A **cut**, a **dissolve**, and a **match cut** represent three very different ways to move from one shot to the next.
+
+Here is the breakdown of each, along with how they differ:
+
+---
+
+### 1. The Cut (Hard Cut)
+* **What it is:** The most basic and common transition in editing. It is an instantaneous switch from Shot A to Shot B, with zero overlap or visual effects. One frame is the first shot; the very next frame is the new shot.
+* **How it feels:** Natural and almost invisible when done well, mimicking how the human eye shifts attention from one object to another.
+* **Why it’s used:** 
+  * To maintain a continuous flow of action (e.g., cutting from a wide shot of two people talking to a close-up of the speaker).
+  * To create energy, urgency, or tension (e.g., fast cutting during an action scene).
+* **Example:** A shot of a detective kicking open a door, cutting instantly to the inside of the room as the door swings open.
+
+---
+
+### 2. The Dissolve (Cross-Dissolve)
+* **What it is:** A gradual transition where Shot A slowly fades out while Shot B simultaneously fades in. For a brief moment, both images are superimposed over each other on the screen.
+* **How it feels:** Dreamy, lyrical, and intentional. Unlike a cut, the audience is meant to notice a dissolve.
+* **Why it’s used:** 
+  * **Passage of time:** It usually signals that significant time has passed (minutes, hours, or years).
+  * **Change of location:** Moving smoothly across a large distance.
+  * **Mental states:** Entering a flashback, a dream sequence, or signaling grief, exhaustion, or memory.
+* **Example:** A shot of an empty battlefield dissolves slowly into the same field 50 years later, covered in grass and flowers.
+
+---
+
+### 3. The Match Cut
+* **What it is:** A transition between two very different scenes that are linked together by a strong visual, thematic, or auditory similarity. 
+  * *Crucial distinction:* While a ""cut"" and a ""dissolve"" are **mechanical** transitions (how the clips physically overlap), a ""match cut"" is a **conceptual** technique. Most match cuts use a standard hard cut, but they match the composition perfectly.
+* **Types of Match Cuts:**
+  * **Graphic Match:** Two objects have the same shape, color, or placement on screen.
+  * **Action/Movement Match:** An action begun in one scene is finished in another.
+  * **Audio Match:** A sound in Scene A seamlessly blends into a totally different sound in Scene B.
+* **Why it’s used:** To create a clever bridge across vast amounts of time or space, or to make a deeper thematic/philosophical connection between two unrelated things.
+* **Famous Examples:**
+  * *2001: A Space Odyssey:* An ape throws a bone into the sky (Graphic/Movement Match); it cuts to an orbital satellite of the exact same shape and trajectory thousands of years later.
+  * *Lawrence of Arabia:* Lawrence blows out a match (Action Match); it cuts immediately to the bright sun rising over the desert.
+
+---
+
+### Summary of Differences
+
+| Transition | The Mechanics | What It Usually Means |
+| :--- | :--- | :--- |
+| **Cut** | Instant switch; one frame ends, the next begins. | ""Look here now."" (Same time/place, continuous action). |
+| **Dissolve** | Shot A fades out *while* Shot B fades in. | ""Time has passed,"" or ""We are entering a memory/dream."" |
+| **Match Cut** | Two different scenes linked by a matching shape, sound, or action. | ""These two completely different things are deeply connected."" |",17,855,14.72,correct
+gemini,gemini-3.8-flash,"What is the difference between a 16:9 and a 9:16 aspect ratio, and which platforms use each?","The fundamental difference between **16:9** and **9:16** is **orientation**. They are inverse versions of the exact same proportion:
+
+*   **16:9 is horizontal (Landscape):** It is 16 units wide and 9 units high. This is the standard ""widescreen"" format designed for human eyes, which naturally see more side-to-side than up-and-down.
+*   **9:16 is vertical (Portrait):** It is 9 units wide and 16 units high. This is a 16:9 frame flipped on its side, designed specifically to fill the screen of a smartphone held naturally in one hand.
+
+---
+
+### Key Technical Differences
+
+| Feature | **16:9 (Landscape)** | **9:16 (Portrait)** |
+| :--- | :--- | :--- |
+| **Orientation** | Horizontal / Widescreen | Vertical / Mobile Fullscreen |
+| **Standard HD Resolution** | 1920 x 1080 pixels | 1080 x 1920 pixels |
+| **Standard 4K Resolution** | 3840 x 2160 pixels | 2160 x 3840 pixels |
+| **Primary Viewing Device** | TVs, PC monitors, laptops, rotated phones | Smartphones held vertically |
+| **Content Type** | Cinematic, narrative, tutorials, gameplay | Fast-paced, selfie-style, quick bites |
+
+---
+
+### Which Platforms Use Each?
+
+#### **16:9 (Widescreen / Landscape)**
+This format is used anywhere long-form content is king or where desktop/TV viewing dominates:
+
+*   **YouTube:** Standard format for main, long-form videos.
+*   **Streaming Services:** Netflix, Disney+, Hulu, Amazon Prime (movies and TV shows).
+*   **Vimeo:** Standard for professional portfolios and filmmaking.
+*   **Twitch:** Standard for livestreaming and gaming.
+*   **Social Media Feeds (Desktop/Landscape viewers):** 
+    *   **LinkedIn** (great for professional video/webinars).
+    *   **X (Twitter)** (standard horizontal video clips).
+    *   **Facebook** (horizontal videos in the standard desktop feed).
+*   **Presentations:** PowerPoint, Google Slides, and Keynote default to 16:9.
+
+#### **9:16 (Vertical / Portrait)**
+This format is the modern standard for mobile-first, short-form video feeds:
+
+*   **TikTok:** The native format for all standard posts.
+*   **Instagram:** 
+    *   **Reels** (full-screen vertical feed).
+    *   **Stories** (24-hour disappearing content).
+*   **YouTube Shorts:** YouTube's competitor to TikTok.
+*   **Facebook:** 
+    *   Facebook Reels.
+    *   Facebook Stories.
+*   **Snapchat:** Spotlight and standard user snaps/stories.
+*   **Pinterest:** Idea Pins and vertical video ads.
+
+---
+
+### Summary Rule of Thumb
+* Create in **16:9** if you expect your audience to **""lean back""** (watch a TV, sit at a computer, or turn their phone sideways for immersive, long-form content).
+* Create in **9:16** if you expect your audience to **""scroll through""** (use their phone with one hand on social media apps).",28,746,13.98,correct
+groq,openai/gpt-oss-20b,"What is the difference between aperture, shutter speed and ISO, and how does each affect a video shot?","### The Exposure Triangle in Video
+
+| Element | What it controls | How it shows up in a video |
+|---------|------------------|----------------------------|
+| **Aperture (f‑stop)** | Size of the lens opening – how much light enters and the depth of field (DoF). | • **Light** – a wider aperture (smaller f‑number) lets in more light.<br>• **Depth of field** – a wide aperture gives a shallow DoF (blurred background), a narrow aperture gives a deep DoF (everything in focus).<br>• **Lens performance** – very wide apertures can introduce softness or aberrations; most lenses are sharpest a few stops down from their maximum. |
+| **Shutter Speed** | How long the sensor is exposed to light per frame. | • **Exposure** – slower shutter = more light, faster shutter = less light.<br>• **Motion blur** – a slower shutter creates more blur (smooth motion), a faster shutter freezes motion.<br>• **Video “look”** – the rule of thumb is *shutter = 2 × frame rate* (180° rule). For 24 fps use 1/48 s (≈1/50 s), for 30 fps use 1/60 s, for 60 fps use 1/120 s. Deviating from this gives a “fast‑motion” or “slow‑motion” feel. |
+| **ISO** | Sensor sensitivity to light. | • **Exposure** – higher ISO lets you shoot in lower light.<br>• **Noise / grain** – higher ISO increases digital noise and reduces dynamic range.<br>• **Dynamic range** – lower ISO preserves more highlight and shadow detail. |
+
+---
+
+## How Each Factor Affects a Video Shot
+
+### 1. Aperture
+
+| What you do | What you get |
+|-------------|--------------|
+| Open the aperture (e.g., f/1.8) | • Brighter image<br>• Shallow depth of field (subject in focus, background blurred)<br>• Potentially softer edges if you’re at the extreme wide end |
+| Close the aperture (e.g., f/8) | • Dimmer image (need more light or higher ISO)<br>• Deeper depth of field (more of the scene in focus)<br>• Usually sharper overall |
+
+**Practical tip:** Use a wide aperture when you want a cinematic look with a soft background (e.g., interviews, portraits). Use a narrow aperture when you need everything sharp (e.g., landscapes, group shots).
+
+### 2. Shutter Speed
+
+| What you do | What you get |
+|-------------|--------------|
+| Slow shutter (e.g., 1/30 s at 24 fps) | • More light (useful in low‑light)<br>• Noticeable motion blur – “smooth” motion, can look dreamy or “slow‑motion” if you’re shooting fast action |
+| Fast shutter (e.g., 1/200 s at 24 fps) | • Less light (may need higher ISO or wider aperture)<br>• Very little motion blur – “crisp” freeze‑frame look, can feel “stiff” if you’re shooting people |
+| Follow the 180° rule | Keeps motion natural and avoids “strobing” or “ghosting” that can happen with odd shutter ratios |
+
+**Practical tip:** If you’re shooting a fast‑moving subject (sports, dance), you might deliberately use a faster shutter to freeze motion. If you want a fluid, cinematic motion blur, keep the shutter at 1/(2×fps).
+
+### 3. ISO
+
+| What you do | What you get |
+|-------------|--------------|
+| Low ISO (e.g., 100–400) | • Cleanest image, best dynamic range<br>• Requires more light or a wider aperture |
+| High ISO (e.g., 800–3200+) | • Allows shooting in dim light or with a fast shutter<br>• Adds digital noise, reduces dynamic range |
+
+**Practical tip:** Keep ISO as low as possible for the cleanest footage. Only bump it up when you’re in a dark environment or need to maintain a particular shutter speed or aperture.
+
+---
+
+## Putting It All Together
+
+1. **Set your desired look** (depth of field, motion blur, noise level).
+2. **Choose aperture** first to control DoF and light.
+3. **Set shutter speed** to match your frame rate (or deliberately deviate for creative effect).
+4. **Adjust ISO** last to fine‑tune exposure without compromising image quality.
+
+### Example Scenario
+
+- **Scene:** Interview in a dimly lit room, 24 fps.
+- **Goal:** Shallow DoF, natural motion blur, minimal noise.
+- **Settings:**
+  - Aperture: f/2.8 (wide enough for shallow DoF, still sharp)
+  - Shutter: 1/48 s (≈1/50 s, 180° rule)
+  - ISO: 400 (keeps noise low, enough light for the chosen aperture/shutter)
+
+If the room is too dark, you could:
+- Open to f/1.8 (more light, shallower DoF)
+- Or raise ISO to 800 (more light, but watch for noise)
+- Or use a faster shutter (e.g., 1/100 s) and compensate with ISO or aperture.
+
+---
+
+### Quick Reference Cheat Sheet
+
+| Situation | Aperture | Shutter | ISO |
+|-----------|----------|---------|-----|
+| Bright light, want shallow DoF | f/1.4–f/2.8 | 1/(2×fps) | 100–200 |
+| Low light, want minimal noise | f/2.8–f/4 | 1/(2×fps) | 200–400 |
+| Fast action, freeze motion | f/4–f/5.6 | 1/(4×fps) | 400–800 |
+| Creative “fast‑motion” look | f/4–f/5.6 | 1/(8×fps) |",92,2048,2.62,partly correct
+groq,openai/gpt-oss-20b,"What does the 180-degree shutter rule mean, and why is it used in filmmaking?","**The 180‑degree rule** is a basic continuity guideline used in filmmaking to keep the spatial relationship between two (or more) characters or objects consistent from shot to shot.
+
+---
+
+### What the rule says
+
+1. **Draw an imaginary line** (the “axis of action”) that runs between the two subjects.  
+2. **Stay on one side** of that line for all shots that show the same action or interaction.  
+3. **Do not cross the line**—otherwise the left‑right positions of the subjects will flip.
+
+In practice, the rule is often visualised as a 180‑degree arc of the camera’s field of view. As long as the camera stays within that arc, the audience can keep track of who is on the left and who is on the right.
+
+---
+
+### Why it matters
+
+| Problem | How the rule solves it |
+|---------|------------------------|
+| **Spatial confusion** | If the camera crosses the axis, the characters swap places. The audience may think the scene has moved or that the characters have turned around, breaking immersion. |
+| **Continuity errors** | Cuts between shots that violate the rule can feel jarring because the relative positions change. |
+| **Editing ease** | Keeping the rule makes it easier to splice shots together smoothly; the audience’s mental map of the space remains intact. |
+| **Audience orientation** | Viewers build a mental “map” of the scene. The rule preserves that map, so the story flows naturally. |
+
+---
+
+### When you can break it
+
+The rule is a *guideline*, not a hard law. Filmmakers sometimes cross the axis deliberately to:
+
+- **Show a change in perspective** (e.g., a character looking back at the camera).
+- **Create disorientation** (e.g., a horror scene where the audience feels lost).
+- **Highlight a narrative twist** (e.g., revealing that a character was actually on the other side all along).
+
+When you do break it, you usually do so for a clear artistic reason and often compensate with other visual cues (e.g., a distinct set piece, a change in lighting, or a cut that signals the shift).
+
+---
+
+### Quick recap
+
+- **Rule**: Keep the camera on one side of an imaginary line between subjects.  
+- **Purpose**: Maintain spatial continuity, avoid confusion, and make editing smoother.  
+- **Exceptions**: Use sparingly for creative effect; always consider the audience’s mental map.
+
+By following the 180‑degree rule, filmmakers help viewers stay oriented and keep the story’s spatial logic intact.",89,1410,1.96,wrong
+groq,openai/gpt-oss-20b,What is a LUT in color grading and how is it different from a preset?,"## What is a LUT?
+
+**LUT** stands for **Look‑Up Table**.  
+In color grading a LUT is a mathematical mapping that tells the software how to change every pixel’s color value (or a group of values) from one space to another.
+
+| Feature | What it does | Typical use cases |
+|---------|--------------|-------------------|
+| **1‑D LUT** | Maps a single channel (e.g., luminance) to another value. | Simple contrast or gamma adjustments. |
+| **3‑D LUT** | Maps a 3‑D cube of RGB values to a new RGB cube. | Full‑color transformations: film emulation, color‑matching, converting from one color space to another (e.g., Rec. 709 → DCI‑P3). |
+| **Size** | 1‑D LUTs are tiny (256 entries). 3‑D LUTs can be 17³, 33³, 65³, or even 128³ entries. | Larger LUTs give smoother, more accurate color mapping. |
+| **Format** | *.cube*, *.3dl*, *.lut*, *.v3d*, *.cube*, *.txt* (many variations). | Most NLEs and color‑grading tools can import/export them. |
+
+### How a LUT works
+
+1. **Input** – The LUT receives the RGB values of each pixel from the source image.  
+2. **Lookup** – For each channel (or the combined RGB vector), the LUT finds the corresponding output value.  
+3. **Output** – The software writes the new RGB values back to the image.  
+
+Because the LUT is a pre‑calculated mapping, applying it is extremely fast—essentially a table lookup per pixel.
+
+### Common LUT workflows
+
+| Stage | What the LUT does | Example |
+|-------|------------------|---------|
+| **Camera‑to‑Rec. 709** | Converts raw sensor data to a standard video space. | A 3‑D LUT that linearizes and applies a gamma curve. |
+| **Creative look** | Applies a stylized color grade (e.g., “Kodak Portra” film emulation). | A 3‑D LUT that shifts hue, saturation, and contrast. |
+| **Color‑matching** | Brings footage from two cameras into the same look. | A 3‑D LUT that maps Camera A’s color space to Camera B’s. |
+| **Output** | Converts the final grade to the delivery format (e.g., DCI‑P3 for cinema). | A 3‑D LUT that maps Rec. 709 → DCI‑P3. |
+
+---
+
+## What is a Preset?
+
+A **preset** is a *bundle of adjustments* that can be applied to a clip or a project. Presets are usually software‑specific and can include:
+
+- **Color adjustments** (Lift, Gamma, Gain, Saturation, Hue, etc.)  
+- **Contrast, exposure, and white‑balance tweaks**  
+- **Vignette, grain, or other stylistic effects**  
+- **Speed, keyframe, or LUT references**  
+
+Presets are often stored as a single file (e.g., *.prst*, *.preset*, *.fxp*, *.cgp*) and are designed to be a quick “one‑click” solution.
+
+### How presets differ from LUTs
+
+| Aspect | LUT | Preset |
+|--------|-----|--------|
+| **Core function** | Pure color mapping (RGB → RGB). | Combination of color adjustments, sometimes including LUTs. |
+| **Granularity** | Pixel‑level mapping; no per‑parameter control. | Parameter‑level control; you can tweak individual sliders after applying. |
+| **Software dependency** | Usually cross‑platform (cube, 3dl, etc.). | Often tied to a specific NLE or plugin (e.g., Premiere Pro presets, DaVinci Resolve LUT packs). |
+| **Use case** | Color‑space conversion, color‑matching, film emulation. | Quick stylistic look, brand templates, or a starting point for further grading. |
+| **Flexibility** | Fixed mapping; changing it requires a new LUT. | Adjustable; you can modify sliders after loading. |
+| **Complexity** | Can be very complex (e.g., 65³ LUTs). | Usually simpler, but can be complex if it contains many layers. |
+
+### Practical example
+
+| Workflow | LUT | Preset |
+|----------|-----|--------|
+| **Color‑matching two cameras** | Apply a 3‑D LUT that maps Camera A → Camera B. | Not ideal; a preset would need to contain a LUT plus additional adjustments. |
+| **Add a “cinematic” look** | Use a 3‑D LUT that emulates a film stock. | Use a preset that includes the LUT plus extra contrast, grain, and vignette. |
+| **Deliver to DCI‑P3** | Apply an output LUT that converts Rec. 709 → DCI‑P3. | A preset could include the LUT plus a final “output” adjustment. |
+
+---
+
+## Bottom‑Line
+
+- **A LUT is a mathematical mapping** that transforms every pixel’s color values. It’s fast, device‑independent, and ideal for color‑space conversion, matching, or applying a specific stylized look at the pixel level.
+
+- **A preset is a higher‑level bundle** of adjustments (sliders, curves, LUT references, etc.) that can be tweaked after application. It’s convenient for quick looks and brand consistency but is usually tied to a particular software.
+
+In many professional workflows, you’ll use **both**: a LUT for the core color transformation and a preset (or a set of manual adjustments) to fine‑tune the creative look.",87,1515,1.92,correct
+groq,openai/gpt-oss-20b,"Explain the difference between a cut, a dissolve and a match cut in editing.","### 1. Cut  
+**What it is**  
+- The most basic transition in film editing.  
+- One shot ends and the next shot begins at the exact same frame (or at a frame that is a logical continuation).  
+- No visual overlap or blending—just an instant switch.
+
+**Why it’s used**  
+- **Pacing**: Quick cuts can create urgency or excitement; long cuts can slow the rhythm.  
+- **Continuity**: Keeps the story moving smoothly from one action to the next.  
+- **Focus**: Directs the viewer’s attention to a new element or location.
+
+**Typical examples**  
+- A character walking out of a door → cut to a close‑up of their face.  
+- A gunshot → cut to the bullet’s trajectory.  
+
+---
+
+### 2. Dissolve (Cross‑fade)  
+**What it is**  
+- A gradual transition where the first shot fades out while the second fades in, overlapping for a brief period.  
+- The two images are superimposed for a moment, creating a “blending” effect.
+
+**Why it’s used**  
+- **Time or place shift**: Suggests that something has changed—time has passed, a new location is being introduced, or a memory is being recalled.  
+- **Emotional tone**: Softens the cut, giving a dream‑like or reflective quality.  
+- **Narrative continuity**: Maintains a visual link between scenes, especially when the action is continuous but the location changes.
+
+**Typical examples**  
+- A day turning into night: a dissolve from a sunny street to a moonlit one.  
+- A character’s memory: a dissolve from present to a flashback.  
+
+---
+
+### 3. Match Cut  
+**What it is**  
+- A *specific type of cut* that links two shots by matching a visual, auditory, or thematic element.  
+- The two shots may be from different locations, times, or even different films, but they share a common shape, motion, color, sound, or idea.
+
+**Why it’s used**  
+- **Visual metaphor**: Connects disparate scenes through a shared image (e.g., a spinning coin → a spinning top).  
+- **Narrative continuity**: Shows that two actions are part of the same chain, even if they happen in different places.  
+- **Stylistic flourish**: Adds a clever, memorable moment that can become a signature of a director’s style.
+
+**Typical examples**  
+- **Shape match**: A close‑up of a round fruit → cut to a round planet.  
+- **Motion match**: A person swinging a bat → cut to a swinging pendulum.  
+- **Sound match**: The sound of a door closing → cut to a closing book.  
+- **Thematic match**: A character’s broken heart (visualized by a shattered glass) → cut to a broken relationship in dialogue.
+
+---
+
+## Quick Comparison
+
+| Feature | Cut | Dissolve | Match Cut |
+|---------|-----|----------|-----------|
+| **Visual overlap** | None | Yes (blending) | None (but elements match) |
+| **Purpose** | Immediate change, pacing | Suggest time/space shift, emotional tone | Link scenes visually or thematically |
+| **Typical feel** | Sharp, decisive | Soft, transitional | Clever, often surprising |
+| **Common usage** | Most frequent transition | Between scenes, flashbacks, dream sequences | Creative storytelling, visual motifs |
+
+---
+
+### Bottom Line
+
+- **Cut** is the default, instant switch that keeps the story moving.  
+- **Dissolve** softens that switch, hinting at a change in time, place, or mood.  
+- **Match Cut** is a deliberate, often artistic choice that uses a shared element to connect two shots, adding depth or a visual punch to the narrative.",87,1272,1.69,correct
+groq,openai/gpt-oss-20b,"What is the difference between a 16:9 and a 9:16 aspect ratio, and which platforms use each?","### 1. What the numbers actually mean  
+
+| Aspect ratio | Width ÷ Height | Common pixel dimensions (HD) | Orientation |
+|--------------|----------------|------------------------------|-------------|
+| **16:9** | 16 ÷ 9 ≈ 1.78 | 1920 × 1080 (Full HD) <br> 1280 × 720 (HD) | **Landscape** (wide) |
+| **9:16** | 9 ÷ 16 ≈ 0.56 | 1080 × 1920 (Full HD) <br> 720 × 1280 (HD) | **Portrait** (tall) |
+
+- **16:9** is the classic “widescreen” format.  
+- **9:16** is simply the 16:9 ratio flipped vertically, making it a tall, vertical frame.
+
+---
+
+### 2. Why the difference matters  
+
+| Aspect | Typical use case | Why it works |
+|--------|------------------|--------------|
+| **16:9** | TV, computer monitors, laptops, YouTube videos, streaming services, most film & TV productions | Designed for horizontal viewing—most screens (desktop, TV, laptop) are wider than they are tall. |
+| **9:16** | Mobile‑first content: Instagram Stories/Reels, TikTok, Snapchat, Facebook Stories, YouTube Shorts | Mobile phones are held vertically by most users; vertical video fills the screen without black bars. |
+
+---
+
+### 3. Platforms that **prefer** or **require** each ratio  
+
+| Platform | Preferred / Required Aspect | Notes |
+|----------|-----------------------------|-------|
+| **YouTube** | 16:9 (default) | 9:16 uploads are accepted but appear with black bars on desktop. |
+| **Vimeo** | 16:9 | Supports other ratios but 16:9 is the standard. |
+| **Netflix, Hulu, Amazon Prime Video** | 16:9 | All content is widescreen. |
+| **Facebook** | 16:9 for feed videos; 9:16 for Stories/Reels | Auto‑detects and crops accordingly. |
+| **Instagram** | 1:1 (square) for feed; 9:16 for Stories/Reels; 16:9 for IGTV (now “Reels”‑style vertical) | 9:16 is the default for Stories/Reels. |
+| **TikTok** | 9:16 | Entire app is built around vertical video. |
+| **Snapchat** | 9:16 | All stories and Discover content are vertical. |
+| **Twitter** | 16:9 for feed videos; 9:16 for “Twitter Spaces” (audio) and some mobile‑only stories | 9:16 is used for mobile‑only “Stories” (now called “Twitter Moments”). |
+| **LinkedIn** | 16:9 for feed videos | 9:16 is not supported for regular posts. |
+| **Pinterest** | 2:3 (vertical) for pins; 9:16 for “Stories” | 9:16 is used for Pinterest Stories. |
+| **YouTube Shorts** | 9:16 | Entire format is vertical. |
+| **TikTok Shorts (YouTube)** | 9:16 | Same as TikTok. |
+
+> **Bottom line:**  
+> • **Landscape (16:9)** = TV, desktop, most streaming services, and the traditional YouTube feed.  
+> • **Portrait (9:16)** = mobile‑first social platforms (TikTok, Instagram Reels/Stories, Snapchat, Facebook Stories, YouTube Shorts).
+
+---
+
+### 4. Quick conversion cheat sheet  
+
+| 16:9 (landscape) | 9:16 (portrait) |
+|------------------|-----------------|
+| 1920 × 1080 | 1080 × 1920 |
+| 1280 × 720 | 720 × 1280 |
+| 3840 × 2160 (4K) | 2160 × 3840 |
+
+If you’re editing a 16:9 video for a platform that wants 9:16, you’ll need to crop or re‑frame the footage so the important content stays within the vertical “safe zone.” Many editing tools (Premiere Pro, Final Cut Pro, DaVinci Resolve, CapCut, etc.) have presets for these ratios.
+
+---
+
+### 5. Practical tips  
+
+| Situation | Recommendation |
+|-----------|----------------|
+| **You want to publish on both YouTube and TikTok** | Shoot in 9:16 (vertical) and then create a 16:9 version by adding pillar‑boxing (black bars) or by re‑framing the shot. |
+| **You’re filming a short for Instagram Stories** | Shoot in 9:16; keep key elements centered to avoid being cut off on different devices. |
+| **You’re creating a TV‑style commercial** | Shoot in 16:9; keep the action within the central 16:9 “safe area” to avoid cropping on different displays. |
+
+---
+
+### 6. TL;DR  
+
+- **16:9** = wide, horizontal. Used by TV, desktop, most streaming services, and the standard YouTube feed.  
+- **9:16** = tall, vertical. Used by mobile‑first social platforms (TikTok, Instagram Reels/Stories, Snapchat, Facebook Stories, YouTube Shorts).  
+
+Knowing which ratio your target platform prefers will save you time and keep your content looking great on every screen.",96,1473,2.11,partly correct
